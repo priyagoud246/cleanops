@@ -1,0 +1,84 @@
+
+.admin-analytics {
+  padding: 24px;
+  background: #f7f9fc;
+  min-height: 100vh;
+}
+
+/* Page title */
+.admin-analytics h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 24px;
+}
+
+/* Chart container */
+.chart-block {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 28px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.chart-block h3 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+/* Stats cards */
+.analytics-stats {
+  display: flex;
+  gap: 20px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.analytics-stats .card {
+  flex: 1;
+  min-width: 220px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.analytics-stats .card p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.analytics-stats .card h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+/* Warning card */
+.analytics-stats .card.warning {
+  background: #fff7ed;
+  border-color: #fdba74;
+}
+
+.analytics-stats .card.warning h3 {
+  color: #c2410c;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .analytics-stats {
+    flex-direction: column;
+  }
+
+  .chart-block {
+    padding: 16px;
+  }
+}

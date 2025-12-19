@@ -1,0 +1,137 @@
+
+
+/* Page wrapper */
+.home-page {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Hero section */
+.hero {
+  background: linear-gradient(180deg, #ecfdf5, #f0fdfa);
+  border-radius: 16px;
+  padding: 48px 24px;
+  text-align: center;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.hero h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 16px;
+  color: #4b5563;
+}
+
+/* Card containers */
+.action-cards,
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+/* Individual card */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* Icons */
+.card .icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 56px;
+  width: 56px;
+  margin: 0 auto 20px;
+  border-radius: 14px;
+  background-color: #eef2ff;
+  color: #2563eb;
+}
+.card .icon svg {
+  height: 26px;
+  width: 26px;
+  display: block;
+}
+
+
+/* Card title */
+.card h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+/* Card description */
+.card p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+/* Buttons */
+.card button {
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: #ffffff;
+  transition: background-color 0.2s ease;
+}
+
+.card button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Secondary button style (like View Requests) */
+.card a button {
+  background-color: #eef2ff;
+  color: #2563eb;
+  border: 1px solid #c7d2fe;
+}
+
+.card a button:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+/* Welcome card */
+.welcome-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 40px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.welcome-card h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.welcome-card p {
+  font-size: 14px;
+  color: #6b7280;
+}

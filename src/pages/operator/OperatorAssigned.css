@@ -1,0 +1,32 @@
+.operator-assigned {
+  padding: 20px;
+}
+
+.header {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+table {
+  width: 100%;
+  background: #fff;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #fff;
+}
+
+.status-badge.assigned { background: #777; }
+.status-badge.onway { background: orange; }
+.status-badge.progress { background: teal; }
+.status-badge.completed { background: green; }
+.status-badge.rejected { background: red; }

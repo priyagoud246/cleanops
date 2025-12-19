@@ -1,0 +1,70 @@
+
+/* Page wrapper */
+.community-page {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Header section */
+.community-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+/* Page title */
+.community-header h1 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Create Project button */
+.create-btn {
+  padding: 8px 16px;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  background-color: #f8fafc;
+  transition: all 0.2s ease;
+}
+
+.create-btn:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.project-list {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.project-item {
+  margin-bottom: 5px;
+}
+
+.project-item a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+
+.project-item h3,
+.project-item p {
+  display: inline;
+  font-size: 15px;
+  font-weight: 600;
+  color: inherit; }
+
+
+.project-item p {
+  margin-left: 8px;
+  font-weight: 400;
+  font-weight: 600;
+}

@@ -1,0 +1,79 @@
+
+.admin-dashboard {
+  padding: 20px;
+}
+
+.page-title {
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+/* summary cards */
+.summary-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+}
+
+.card.pending { border-left: 4px solid #f59e0b; }
+.card.success { border-left: 4px solid #10b981; }
+.card.danger { border-left: 4px solid #ef4444; }
+
+/* filters */
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.filters input,
+.filters select {
+  padding: 8px;
+}
+
+/* split layout */
+.split {
+  display: grid;
+  grid-template-columns: 60% 40%;
+  gap: 16px;
+}
+
+.left, .right {
+  background: #fff;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+/* table */
+.requests-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.requests-table th,
+.requests-table td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.requests-table tr {
+  cursor: pointer;
+}
+
+.requests-table tr:hover {
+  background: #f8fafc;
+}
+
+.active-row {
+  background: #eff6ff;
+}
